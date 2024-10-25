@@ -9,9 +9,6 @@
 ### Prerequisites
 Before installing Asteroids Plus, ensure you have the following installed on your system:
 - Python (Download from [python.org](https://python.org))'=
-- Pygame, which can be installed in your terminal using pip:
-  ```sh
-  pip install pygame
 - refer the rest of the instructions to How to build section at the end of this file
 ### Installation Instructions
 #### Window Users
@@ -23,7 +20,7 @@ Before installing Asteroids Plus, ensure you have the following installed on you
 4. Run the game with Python:
     ```sh
     python menu.py
-#### macOS Users
+#### macOS and Linux Users
 1. The binary will not work due to security reasons, thereby please navigate to How to Install and Run section to execute the program through terminal or IDE
 
 #### ENJOY PLAYING SPACE RIDER!
@@ -32,8 +29,14 @@ Before installing Asteroids Plus, ensure you have the following installed on you
 Follow this project board to know the latest status of the project: [[http://...]([http://...])  ](https://github.com/orgs/cis3296s24/projects/62/views/2)
 
 ### How to build
-- Fork this github repository from the main branch
-- Clone the repository in your desired editor
 - Ensure Python is installed
-- Download the latest version of Pygames in your terminal
+- Clone the repository in your desired folder
+- Ideally create a virtual environment
+- From the root directory:
+-- Run the command
+  ```sh
+  pip install -r requirements.txt
+  
+- To run:
+- If you have created a virtual environment, activate it
 - Run the menu.py to compile and launch the Asteroids+ program
