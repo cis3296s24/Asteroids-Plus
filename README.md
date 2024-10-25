@@ -40,3 +40,7 @@ Follow this project board to know the latest status of the project: [[http://...
 - To run:
 - If you have created a virtual environment, activate it
 - Run the menu.py to compile and launch the Asteroids+ program
+
+### Gathering a NewsAPI key to use the News menu
+- To use the news menu, gather an API key from https://newsapi.org/register
+- From the .env environment file, set the PYTHON_APP_NEWSAPI_KEY to this value
